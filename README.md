@@ -317,7 +317,7 @@ The code was written as part of the learning process, while ChatGPT provided gui
 
 ## Disclaimer
 
-This project is an educational Machine Learning mini-project.
+This project is a learning-oriented Machine Learning project developed to explore regression workflows in an aerospace context.
 
 The dataset is synthetic and the model is not intended to represent validated turbofan performance.
 
